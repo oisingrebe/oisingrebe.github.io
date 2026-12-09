@@ -219,6 +219,11 @@ h2 {
     max-width: 260px;
   }
 
+  .buttons-three {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 780px;
+  }
+
   .stats span {
     font-size: 0.9375rem;
   }
