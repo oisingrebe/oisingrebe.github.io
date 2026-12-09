@@ -153,6 +153,16 @@ h2 {
   background: rgba(255, 255, 255, 0.9);
 }
 
+/* Light button on a dark section: keep the text dark */
+.dark .button-light {
+  color: var(--ink);
+  background: var(--white);
+}
+
+.dark .button-light:hover {
+  background: rgba(255, 255, 255, 0.85);
+}
+
 /* Stats row */
 .stats {
   display: grid;
@@ -202,6 +212,11 @@ h2 {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     max-width: 540px;
+  }
+
+  .buttons-single {
+    grid-template-columns: 1fr;
+    max-width: 260px;
   }
 
   .stats span {
